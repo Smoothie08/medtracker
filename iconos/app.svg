@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#ffc2d5"/>
+<g transform="rotate(-38 256 256) translate(256 256) scale(1.08 1) translate(-256 -256)">
+<path fill="#d3206a" d="M256 166H142A90 90 0 0 0 142 346H256Z"/><path fill="#fff6f9" d="M256 166H370A90 90 0 0 1 370 346H256Z"/>
+<path fill="none" stroke="#ff8fb3" stroke-width="20" stroke-linecap="round" d="M96 238A48 48 0 0 1 138 200H164"/>
+</g>
+<g transform="translate(256 256) scale(.74) translate(-256 -256)">
+<g stroke="#ffc2d5" stroke-width="14" stroke-linejoin="round">
+<path fill="#ff6f9c" d="M244 262C222 304 196 334 168 352L206 358L218 394C246 364 262 322 268 276Z"/>
+<path fill="#ff6f9c" d="M268 262C290 304 316 334 344 352L306 358L294 394C266 364 250 322 244 276Z"/>
+<path fill="#ff8fb3" d="M256 256C222 190 158 164 136 190C112 220 116 292 140 316C164 338 226 310 256 256Z"/>
+<path fill="#ff8fb3" d="M256 256C290 190 354 164 376 190C400 220 396 292 372 316C348 338 286 310 256 256Z"/>
+<path fill="#d3206a" d="M256 218C284 216 296 232 296 256C296 280 284 296 256 294C228 296 216 280 216 256C216 232 228 216 256 218Z"/>
+</g>
+<path fill="none" stroke="#d3206a" stroke-width="10" stroke-linecap="round" d="M160 224Q186 232 204 246M160 282Q186 276 204 266M352 224Q326 232 308 246M352 282Q326 276 308 266"/>
+</g>
+</svg>

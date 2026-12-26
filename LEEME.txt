@@ -1,0 +1,20 @@
+NAYE'S MEDTRACKER: cómo publicarla e instalarla
+
+1. Crea un repositorio nuevo en GitHub (por ejemplo, "medtracker") y sube
+   todo lo de esta carpeta a la raíz, con sus subcarpetas.
+2. En el repositorio: Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. En un par de minutos queda en https://TU-USUARIO.github.io/medtracker/
+4. En el iPhone, abre ese enlace en Safari, toca Compartir (en iOS 26 está
+   dentro del botón de tres puntos) y elige "Agregar a inicio".
+5. Ábrela siempre desde el ícono.
+
+El repositorio solo contiene la app. Lo que se marca se queda en el teléfono.
+Para actualizarla, sube los archivos cambiados: los registros no se pierden
+mientras el enlace sea el mismo.
+
+RECORDATORIO
+En la app: Ajustes > Recordatorio > elige la hora > Agregar al Calendario.
+Se abre Safari y el iPhone ofrece agregar el evento diario con alerta.
+Si no se abre desde la app, haz lo mismo entrando al enlace en Safari.
+
+La carpeta "iconos" trae los SVG sueltos; la app no los necesita para funcionar.
